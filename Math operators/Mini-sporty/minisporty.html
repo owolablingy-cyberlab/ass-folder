@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mind Vault Game</title>
+   
+</head>
+<body>
+
+    <div class="game-container">
+        <h2>Crack the Code</h2>
+        <p>Guess a number between <strong>1 and 10</strong></p>
+        
+        <input type="number" id="user-guess" placeholder="Enter number...">
+        <button onclick="playGame()" id="btn">Unlock</button>
+        
+        <p id="message">Status: Waiting...</p>
+        <p>Attempts: <span id="attempt-count">0</span> / 5</p>
+    </div>
+ <style>
+       
+        body {
+            font-family: sans-serif;
+            text-align: center;
+            background-color: #f4f4f4;
+            margin-top: 50px;
+        }
+        .game-container {
+            background: white;
+            padding: 30px;
+            width: 300px;
+            margin: auto;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+        }
+        input {
+            padding: 10px;
+            width: 60%;
+            margin-bottom: 10px;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:disabled {
+            background-color: #ccc; 
+            cursor: not-allowed;
+        }
+        #message {
+            font-weight: bold;
+            margin-top: 20px;
+        }
+    </style>
+    <script src="./minisporty.js">
+    </script>
+</body>
+</html>

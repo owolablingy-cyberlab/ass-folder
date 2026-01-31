@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arithmetic operatores</title>
+    <link type="favicon" href="">
+</head>
+<body>
+    <div class="calculator-container">
+    
+    <input type="number" id="input-one" placeholder="First Number">
+    
+    <select id="operators">
+        <option value="+">+(addition)</option>
+        <option value="-">-(subtraction)</option>
+        <option value="*">*(mutiplication)</option>
+        <option value="/">/ (division)</option>
+        <option value="%">% (Modulus)</option>
+        <option value="**">** (Exponent)</option>
+    </select>
+
+    <input type="number" id="input-two" placeholder="Second Number">
+    
+    <button onclick="Calculator()" id="btn" style="cursor: pointer;">Calculate</button>
+    
+    <div id="display-area">
+        <h3>Result:   <span id="answer">0</span></h3>
+    </div>
+</div>
+
+</body>
+<script src="./script.js"></script>
+</html>
